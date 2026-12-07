@@ -1,0 +1,8 @@
+{
+  "name": "لوازم آرایشی و بهداشتی محسن",
+  "description": "پیش‌نمایش فروشگاه اینترنتی لوازم آرایشی و بهداشتی محسن— روش انواع محصولات آرایشی",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

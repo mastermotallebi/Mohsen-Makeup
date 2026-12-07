@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="32" fill="#F7F5F3"/>
+  <ellipse cx="200" cy="336" rx="108" ry="15" fill="#E5DCD8"/>
+  <!-- Open compact blush case -->
+  <circle cx="200" cy="145" r="82" fill="#1F2024" stroke="#36383F" stroke-width="3"/>
+  <circle cx="200" cy="145" r="68" fill="#E6EAEE"/>
+  <path d="M158 122L218 92" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" opacity="0.65"/>
+  <path d="M170 138L206 120" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" opacity="0.5"/>
+  <!-- Hinge -->
+  <rect x="170" y="218" width="60" height="14" rx="5" fill="#C9A86A"/>
+  <!-- Lower Pan -->
+  <circle cx="200" cy="256" r="84" fill="#1F2024" stroke="#36383F" stroke-width="3"/>
+  <circle cx="200" cy="256" r="64" fill="#E29A95"/>
+  <circle cx="200" cy="256" r="56" fill="#D9827C"/>
+  <path d="M168 238C184 224 216 224 232 238" stroke="#E9A8A3" stroke-width="3" stroke-linecap="round" opacity="0.6"/>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="32" fill="#F7F5F3"/>
+  <ellipse cx="200" cy="334" rx="112" ry="14" fill="#E3DDD8"/>
+  <!-- Large Powder Brush -->
+  <path d="M120 132C112 94 134 68 150 68C166 68 188 94 180 132H120Z" fill="#DFC9BA" stroke="#C8B0A0" stroke-width="2"/>
+  <path d="M126 102C136 86 164 86 174 102" stroke="#B4927D" stroke-width="2" opacity="0.5"/>
+  <rect x="134" y="132" width="32" height="46" rx="4" fill="#C9A86A"/>
+  <rect x="140" y="178" width="20" height="142" rx="10" fill="#1F2024"/>
+  <!-- Angled Blush Brush -->
+  <path d="M206 146C202 114 218 88 234 94C248 100 256 122 250 146H206Z" fill="#E4CFC2" stroke="#C8B0A0" stroke-width="2"/>
+  <rect x="214" y="146" width="28" height="42" rx="4" fill="#C9A86A"/>
+  <rect x="220" y="188" width="16" height="132" rx="8" fill="#1F2024"/>
+  <!-- Blending Sponge -->
+  <path d="M286 248C270 248 258 264 258 286C258 308 272 322 292 322C312 322 326 308 326 286C326 264 306 232 292 222C289 220 286 248 286 248Z" fill="#E79E99" stroke="#D38580" stroke-width="2"/>
+</svg>

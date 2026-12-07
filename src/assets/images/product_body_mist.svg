@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="32" fill="#F7F5F6"/>
+  <ellipse cx="200" cy="340" rx="76" ry="13" fill="#E2DCE0"/>
+  <!-- Body Mist / Fragrance Glass Cylinder -->
+  <rect x="148" y="130" width="104" height="196" rx="26" fill="#F8E7EB" stroke="#DFC3CA" stroke-width="2.5"/>
+  <rect x="155" y="148" width="90" height="168" rx="20" fill="#F2D7DF" fill-opacity="0.65"/>
+  <!-- Spray Neck & Cap -->
+  <rect x="182" y="110" width="36" height="20" rx="4" fill="#D5B87B"/>
+  <rect x="172" y="66" width="56" height="44" rx="12" fill="#D5B87B" stroke="#BEA062" stroke-width="2"/>
+  <!-- Label -->
+  <rect x="166" y="182" width="68" height="98" rx="10" fill="#FFFDFD"/>
+  <path d="M200 204C206 212 212 216 212 224C212 230.6 206.6 236 200 236C193.4 236 188 230.6 188 224C188 216 194 212 200 204Z" fill="#C96B84" fill-opacity="0.3" stroke="#C96B84" stroke-width="1.8"/>
+  <rect x="178" y="248" width="44" height="4.5" rx="2.25" fill="#242529"/>
+  <rect x="184" y="259" width="32" height="3.5" rx="1.75" fill="#9A8C92"/>
+</svg>

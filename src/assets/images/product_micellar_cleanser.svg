@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="32" fill="#F4F6F7"/>
+  <ellipse cx="200" cy="340" rx="84" ry="13" fill="#DCE2E6"/>
+  <!-- Micellar Bottle -->
+  <path d="M144 128C144 114 156 102 170 102H230C244 102 256 114 256 128V312C256 322 248 330 238 330H162C152 330 144 322 144 312V128Z" fill="#EAF4F7" stroke="#C4D8DF" stroke-width="2.5"/>
+  <!-- Liquid level -->
+  <path d="M147 166C166 158 184 172 200 166C216 160 234 172 253 166V311C253 320 246 327 237 327H163C154 327 147 320 147 311V166Z" fill="#D8ECF2"/>
+  <!-- Cap -->
+  <rect x="174" y="64" width="52" height="38" rx="10" fill="#F2B5C0"/>
+  <rect x="184" y="54" width="32" height="14" rx="5" fill="#E89BA9"/>
+  <!-- Label -->
+  <rect x="158" y="192" width="84" height="96" rx="12" fill="#FFFFFF" fill-opacity="0.92"/>
+  <circle cx="200" cy="224" r="14" stroke="#629FB0" stroke-width="2" fill="#EAF5F8"/>
+  <rect x="174" y="250" width="52" height="5" rx="2.5" fill="#1F2024"/>
+  <rect x="180" y="262" width="40" height="4" rx="2" fill="#8C99A2"/>
+</svg>
